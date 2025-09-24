@@ -1,0 +1,6 @@
+"ID","Title","Assigned To","Case ID","Expected Result","Preconditions","Status","Steps","Tested By"
+"T1","Hatalı mail formatı ile üyelik","Türker Beşe","C1","Mail adresi kabul edilmez ve sistem hata verir","","Passed","","Türker Beşe"
+"T2","Formata uygun olmayan şifre","Türker Beşe","C2","Sistem şifreyi kabul etmemeli ve hata vermelidir.","","Failed","","Türker Beşe"
+"T5","Hatalı isim ile üyelik","Türker Beşe","C9","Sistem hata raporu göstermelidir","","Failed","","Türker Beşe"
+"T4","Geçerli bir mail adresi ve şifre ile üyelik","Türker Beşe","C4","Alanlar başarılı şekilde doğrulanırsa, Sign Up’a tıklanıldığında Profile Settings sayfası açılır.","Kullanılan mail adresi sisteme kayıtlı olmamalıdır","Blocked","","Türker Beşe"
+"T3","Zaten kayıtlı olan bir maille üyelik","Türker Beşe","C3","Sistem hata vermeli ve mail adresinin zaten kayıtlı olduğunu söylemelidir.","[C4] ile bir üyelik oluşturulmalıdır","Passed","","Türker Beşe"

@@ -1,0 +1,11 @@
+"ID","Title","Assigned To","Case ID","Expected Result","Preconditions","Status","Steps","Tested By"
+"T22","Günlük giriş ekranında tarih otomatik olarak bugüne ayarlanmalı","Türker Beşe","C22","","Sisteme giriş yapılmış olmalı","Passed","Step Description:
+Günlük kısmına girilir
+Expected Result:
+Bugünün tarihi görünmelidir
+","Türker Beşe"
+"T23","Ürün eklendiğinde kalori hesabı doğru güncellenmeli","Türker Beşe","C23","Seçilen ürüne uygun olarak kalori kısmı güncellenmelidir","Sisteme giriş yapılmış olmalıdır","Passed","","Türker Beşe"
+"T24","Ürün silindiğinde toplam kalori düşmeli","Türker Beşe","C24","Ürün çıkarıldıkça kalori uygun şekilde azalmalıdır.","Sisteme giriş yapılmalıdır
+[C23] yapılmalıdır","Passed","","Türker Beşe"
+"T25","Gün değiştirilince önceki günün verileri görüntülenmeli","Türker Beşe","C25","Gösterilen bilgiler sayfa yenilenmeden güncellenmelidir.","Sisteme giriş yapılmış olmalıdır","Retest","","Türker Beşe"
+"T26","Boş gün seçildiğinde veri olmadığı mesajı çıkmalı","Türker Beşe","C26","Veri olmadığı mesajı çıkmalıdır.","Sisteme giriş yapılmış olmalı","Retest","","Türker Beşe"

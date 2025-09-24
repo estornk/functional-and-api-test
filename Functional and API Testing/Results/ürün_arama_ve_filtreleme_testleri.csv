@@ -1,0 +1,11 @@
+"ID","Title","Assigned To","Case ID","Expected Result","Preconditions","Status","Steps","Tested By"
+"T17","Arama alanı boşken “Enter” basıldığında sonuç vermemeli","Türker Beşe","C17","Hiçbir sonuç vermez/hata verir","Geçerli bir kullanıcı hesabıyla sisteme giriş yapılmış olmalıdır.","Passed","","Türker Beşe"
+"T18","Var olmayan ürün adı girildiğinde “Sonuç bulunamadı” mesajı çıkmalı","Türker Beşe","C18","""""Sonuç bulunamadı"""" mesajı çıkmalı","Geçerli bir kullanıcı hesabıyla sisteme giriş yapılmış olmalıdır.
+
+","Passed","","Türker Beşe"
+"T19","Geçerli ürün adı girildiğinde doğru ürün listelenmeli","Türker Beşe","C19","Doğru ürün listelenmelidir","Geçerli bir kullanıcı hesabıyla sisteme giriş yapılmış olmalıdır.
+
+","Passed","","Türker Beşe"
+"T20","Filtre seçildiğinde sadece uygun ürünler listelenmeli","Türker Beşe","C20","Filtrelenen kategorideki ürünler gösterilmelidir","Sisteme giriş yapılmış olmalıdır.","Passed","","Türker Beşe"
+"T21","Filtre temizlendiğinde tüm ürünler tekrar listelenmeli","Türker Beşe","C21","Tüm ürünlerin görünür olması gerekir.","Sisteme giriş yapılmış olmalı
+Arama kısmında herhangi bir filtre seçilmiş olmalı","Passed","","Türker Beşe"

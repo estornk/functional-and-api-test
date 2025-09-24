@@ -1,0 +1,13 @@
+"ID","Title","Assigned To","Case ID","Expected Result","Preconditions","Status","Steps","Tested By"
+"T11","Ad alanı boş bırakıldığında uyarı mesajı çıkmalı","Türker Beşe","C11","Hata vermelidir","Geçerli bir kullanıcıyla sisteme giriş yapılmış olmalı
+Profil ayarları kısmında olunmalı","Passed","","Türker Beşe"
+"T12","1 karakterlik ad kabul edilmemeli","Türker Beşe","C12","İsmin kabul edilmediğine dair hata alınmalıdır","Geçerli bir kullanıcıyla sisteme giriş yapılmış olmalı
+Profil ayarları kısmında olunmalı","Failed","","Türker Beşe"
+"T13","Geçeresiz boy girilememeli","Türker Beşe","C13","Form kabul edilmemeli ve hata vermelidir","Geçerli bir kullanıcıyla sisteme giriş yapılmış olmalı
+","Passed","","Türker Beşe"
+"T14","Geçersiz kilo girilememeli","Türker Beşe","C14","Form kaydedilmemeli ve hata vermelidir","Geçerli bir kullanıcıyla sisteme giriş yapılmış olmalı
+","Passed","","Türker Beşe"
+"T15","Herhangi bir alan boş bırakılamamalı","Türker Beşe","C15","Kaydet düğmesi etkin olmamalıdır","Geçerli bir kullanıcıyla sisteme giriş yapılmış olmalı
+Profil ayarları kısmında olunmalı","Passed","","Türker Beşe"
+"T16","Tüm bilgiler doğru formatta olduğunda kaydedilebilmeli","Türker Beşe","C16","Tüm bilgiler sisteme kaydedilir","Geçerli bir kullanıcıyla sisteme giriş yapılmış olmalı
+Profil ayarları kısmında olunmalı","Passed","","Türker Beşe"

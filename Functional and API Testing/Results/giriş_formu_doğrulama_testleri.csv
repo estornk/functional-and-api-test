@@ -1,0 +1,5 @@
+"ID","Title","Assigned To","Case ID","Expected Result","Preconditions","Status","Steps","Tested By"
+"T7","Boş email alanı","Türker Beşe","C5","Hata mesajı görüntülenir","","Passed","","Türker Beşe"
+"T8","Geçersiz email","Türker Beşe","C6","Hata mesajı gösterilir","Denenecek mail adresi sisteme kayıtlı olmamalıdır","Passed","","Türker Beşe"
+"T9","Hatalı şifre ile giriş yapmak","Türker Beşe","C7","Hatalı şifre uyarısı görüntülenmelidir.","Denenecek mail adresi sistemde kayıtlı olmalıdır","Passed","","Türker Beşe"
+"T10","Doğru mail ve şifre","Türker Beşe","C8","Sonuç doğrulanmalı ve sisteme giriş yapılmalı","Kullanılacak mail adresi doğru ve şifre eşleşiyor olmalıdır","Passed","","Türker Beşe"
